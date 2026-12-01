@@ -1,0 +1,4 @@
+subscription_id = "pega-aqui-tu-id"
+sufijo          = "sjr2026"
+sql_password    = "cambia-esta-clave"
+mi_ip           = "0.0.0.0"
